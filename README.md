@@ -105,17 +105,3 @@ These findings describe the 70 survey respondents and should not be generalised 
 This project demonstrates how data analytics can be used to explore food consumption patterns, spending behavior, affordability and nutritional awareness.
 
 It strengthened my practical skills in data preparation, analytical thinking, DAX, dashboard development and communicating insights through data visualization.
-
-## 📸📷 Dashboard Preview
-### Page 1 — Food Economy Overview
-![Food Economy Overview](Dashboard-Screenshots/
-Food Consumption Dashboard Page 1.png)
-### Page 2 — Spending & Consumer Behavior
-![Spending & Consumer Behavior](Dashboard-Screenshots/
-Food Consumption Dashboard Page 2.png)
-### Page 3 — Food Affordability
-![Food Affordability](Dashboard-Screenshots/
-Food Consumption Dashboard Page 3.png)
-### Page 4 — Nutrition & Health
-![Nutrition & Health](Dashboard-Screenshots/
-Food Consumption Dashboard Page 4.png)
