@@ -108,10 +108,10 @@ It strengthened my practical skills in data preparation, analytical thinking, DA
 
 ## 📸📷 Dashboard Preview
 ### Page 1 — Food Economy Overview
-![Food Economy Overview](dashboard-screenshots/Food Consumption Dashboard Page 1.png)
+![Food Economy Overview](Dashboard-Screenshots/Food Consumption Dashboard Page 1.png)
 ### Page 2 — Spending & Consumer Behavior
-![Food Economy Overview](dashboard-screenshots/Food Consumption Dashboard Page 2.png)
+![Spending & Consumer Behavior](Dashboard-Screenshots/Food Consumption Dashboard Page 2.png)
 ### Page 3 — Food Affordability
-![Food Economy Overview](dashboard-screenshots/Food Consumption Dashboard Page 3.png)
+![Food Affordability](Dashboard-Screenshots/Food Consumption Dashboard Page 3.png)
 ### Page 4 — Nutrition & Health
-![Food Economy Overview](dashboard-screenshots/Food Consumption Dashboard Page 4.png)
+![Nutrition & Health](Dashboard-Screenshots/Food Consumption Dashboard Page 4.png)
